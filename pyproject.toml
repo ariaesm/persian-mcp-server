@@ -10,6 +10,22 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Aria Esmaeilzadeh", email = "79230068+ariaesm@users.noreply.github.com" }]
+keywords = ["mcp", "mcp-server", "persian", "farsi", "jalali", "iran", "ai-agents"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/ariaesm/persian-mcp-server"
+Repository = "https://github.com/ariaesm/persian-mcp-server"
+Issues = "https://github.com/ariaesm/persian-mcp-server/issues"
 
 [project.scripts]
 persian-mcp-server = "persian_mcp_server.server:main"
