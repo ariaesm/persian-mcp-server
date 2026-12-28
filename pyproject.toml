@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persian-mcp-server"
+version = "1.0.0"
+description = "Zero-dependency MCP server for Jalali dates, Iranian ID/IBAN validation, Toman/Rial utilities, and Persian text normalization."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Aria Esmaeilzadeh", email = "79230068+ariaesm@users.noreply.github.com" }]
+
+[project.scripts]
+persian-mcp-server = "persian_mcp_server.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
